@@ -1,0 +1,6 @@
+20/11/25
+A lot to do, we need to 
+[] Clean up repository of our thesis code
+[] Do the data analysis for at least one tiff for lidke lab
+[] Email Paul back some preliminary results 
+ 
