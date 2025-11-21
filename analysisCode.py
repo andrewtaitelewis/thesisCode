@@ -18,7 +18,6 @@ if(os.path.isdir('data')):
 
 #We'll just load it from a csv
 
-
 def model(t,td,D,L,a,w0,sigma):
     '''Catch all hop diffusion model'''
     return a/(((L**2)/3)*(1-np.exp(-t/td))+ 4*D*t + w0**2 +4*sigma**2)**3
